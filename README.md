@@ -107,7 +107,23 @@ Within local scope or block scope a variable is declared within a function or bl
 
 
 
-Switch statements are used to execute a certain clock of code which corresponds to  a single value of an expression. Blocks of code within the switch statement are executed based on corresponding constant value of the case. At the bottom of a case’s code block is “break”, allowing the program to exit the switch statement and preventing it from falling through to the next case. “Continue” is not supported within switch statements to evaluate all expressions.
+**Switch statements** are used to execute a certain clock of code which corresponds to  a single value of an expression. Blocks of code within the switch statement are executed based on corresponding constant value of the case. At the bottom of a case’s code block is “break”, allowing the program to exit the switch statement and preventing it from falling through to the next case. “Continue” is not supported within switch statements to evaluate all expressions.
+	
+	int x = 5;
+    switch(x){
+        case 3:
+            cout << "switch x equals 3?? \n";
+            break;
+        case 4:
+            cout << "switch x equals 4.. \n";
+            break;
+        case 5:
+            cout << " yippee! switch x equals 5!! \n";
+            break;
+        case 6:
+            cout << "not case 6. \n";
+            break;
+    } // outputs "yippee!..." (case 5)
 
 ## Classes and Inheritance:
 
