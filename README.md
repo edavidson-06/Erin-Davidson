@@ -102,11 +102,8 @@ Technically, multiple values cannot be returned from a function, however to get 
 
 **Data is passed by value**, however a value can be explicitly passed by reference by using & on a variable by creating a reference variable to the memory address. Passing by value does alter the original value, whereas passing by value does not. Passing by reference is very useful to alter arguments as it passes the address of the value within a variable as opposed to a copy of the value.
 
-**local variables, parameters, and arguments are all stored on the stack unless dynamically allocated to the heap. **
+**local variables, parameters, and arguments are all stored on the stack unless dynamically allocated to the heap.**
 Within local scope or block scope a variable is declared within a function or block and is only visible there. The variable is destroyed from memory once it reaches the end of the block that it was declared in. If a variable is manually allocated to the heap using ‘new’  or ‘malloc’ it must also be manually destroyed from the heap by calling ‘delete’ to free the memory.
-
-
-
 
 
 
